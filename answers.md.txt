@@ -1,0 +1,22 @@
+﻿Q 6 
+
+1. What is the time complexity of Contains in a List<T> versus a HashSet<T>?
+
+- List<T>: O(n), because it may need to check every element.
+- HashSet<T>: O(1) on average, because it uses hashing.
+
+2. What happens if you add the same key twice to a Dictionary using Add? What about using the indexer?
+
+Using Add() with an existing key throws an exception. Using the indexer updates the existing value instead.
+
+3. Why must GetHashCode be overridden together with Equals?
+
+Because equal objects must have the same hash code. This is important for collections like HashSet and Dictionary.
+
+4. Which collection would you choose for an Undo feature? For a task queue? Why?
+
+I would use Stack<T> for an Undo feature because it follows LIFO (Last In, First Out). I would use Queue<T> for a task queue because it follows FIFO (First In, First Out).
+
+5. What is the difference between where T : class and where T : struct?
+
+where T : class means T must be a reference type. where T : struct means T must be a value type.
