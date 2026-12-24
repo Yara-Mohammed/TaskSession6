@@ -127,7 +127,7 @@ namespace ConsoleApp1
 
 
 
-        //part 3.a
+        //part 3
          class Box<T>
         {
             public T Value { get; set; }
@@ -141,7 +141,7 @@ namespace ConsoleApp1
         }
        
         
-        //3.b
+       
         
         public static T Max<T>(T a, T b) where T : IComparable<T>
         {
